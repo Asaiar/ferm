@@ -55,12 +55,14 @@ skills-lock.json     фиксация версий навыков
 
 ## Быстрый старт
 
-Пока проект не скаффолднут. После M1:
-
 ```bash
 npm install
-npm run dev
+npm run dev        # dev server
+npm run verify     # typecheck + тесты + production playtest
 ```
+
+Скрипты: `dev`, `build`, `preview`, `typecheck`, `test`, `playtest`,
+`playtest:build`, `verify`.
 
 ## Правила разработки
 

@@ -125,12 +125,13 @@ skills-lock.json     фиксация версий навыков
 
 ## Полезные команды
 
-Появятся после скаффолда (этап M1):
-
 ```
-npm run dev
-npm run build
-npm run typecheck
-npm run test
-npm run playtest
+npm run dev            dev server
+npm run build          production build
+npm run preview        предпросмотр сборки
+npm run typecheck      tsc --noEmit
+npm run test           Vitest
+npm run playtest       Playwright (dev)
+npm run playtest:build Playwright (production)
+npm run verify         typecheck + test + playtest:build
 ```

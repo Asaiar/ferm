@@ -24,15 +24,19 @@
 
 ## M1 — Скаффолд и пустая ферма
 
-- [ ] Создать проект через навык `phaser-init` (Phaser 4 + TS + Vite + Vitest).
-- [ ] Зафиксировать версии зависимостей, настроить `strict`.
-- [ ] Добавить скрипты: `dev`, `build`, `preview`, `typecheck`, `test`, `playtest`.
-- [ ] Настроить `Scale.FIT`, 360 × 640, `pixelArt`, портрет, CSS safe-area.
-- [ ] Реализовать `BootScene` → `PreloadScene` → `FarmScene` + `UIScene`.
-- [ ] Нарисовать фон, дом и 6 грядок плейсхолдерами.
-- [ ] Добавить `GameState` и `createInitialState`.
-- [ ] Добавить `Store`, `EventBus`, заглушку `SaveManager`.
-- [ ] Smoke-плейтест: канвас не пустой, сцена активна, ошибок нет.
+Статус: **завершён, ждёт приёмки.**
+
+- [x] Создать проект через навык `phaser-init` (Phaser 4 + TS + Vite + Vitest).
+- [x] Зафиксировать версии зависимостей, настроить `strict`.
+- [x] Добавить скрипты: `dev`, `build`, `preview`, `typecheck`, `test`, `playtest`.
+- [x] Настроить `Scale.FIT`, 360 × 640, `pixelArt`, портрет, CSS safe-area.
+- [x] Реализовать `BootScene` → `PreloadScene` → `FarmScene` + `UIScene`.
+- [x] Нарисовать фон, дом и 6 грядок плейсхолдерами.
+- [x] Добавить `GameState` и `createInitialState`.
+- [x] Добавить `Store`, `EventBus`, заглушку `SaveManager`.
+- [x] Smoke-плейтест: канвас не пустой, сцена активна, ошибок нет.
+
+Версии: Phaser 4.2.1, TypeScript 7.0.2, Vite 8.4.1, Vitest 5.1.2, Playwright 1.65.2.
 
 **Приёмка:** `npm run dev` открывает ферму с 6 грядками; `typecheck`, `test`,
 `playtest` проходят; на 390 × 844 ничего не обрезано.
