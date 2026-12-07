@@ -210,7 +210,9 @@ FarmScene  ──launch──►  UIScene
 
 ## 8. Отрисовка фермы
 
-- Дизайн-разрешение: 1080 × 1920, `Scale.FIT`, `autoCenter.BOTH`.
+- Базовое разрешение: 360 × 640, `Scale.FIT`, `autoCenter.BOTH`,
+  `pixelArt: true`, `roundPixels: true`.
+- Спрайты рисуются в 1x и не масштабируются в файлах.
 - Сетка грядок: 2 колонки × 3 ряда.
 - Каждая грядка — `Container`: фон, культура, прогресс-бар, зона нажатия.
 - Позиции и размеры — из `config/theme.ts`, не «на глаз» в сцене.
@@ -309,7 +311,9 @@ interface PlatformAdapter {
 - перезагрузка и восстановление;
 - мобильные viewport.
 
-**Ручная проверка:** iOS Safari, Android Chrome, safe-area, поворот экрана.
+**Ручная проверка:** iOS Safari и Android Chrome на реальном телефоне.
+Владелец открывает публичную ссылку и подтверждает safe-area и отсутствие
+ошибок; Playwright проверяет эмуляцию до этого.
 
 ## 15. Сборка и запуск
 
@@ -321,6 +325,10 @@ npm run typecheck  tsc --noEmit
 npm run test       Vitest
 npm run playtest   Playwright-сценарий
 ```
+
+Публикация 0.1: GitHub-репозиторий + Vercel (статический `dist`).
+Деплой выполняется только по команде владельца и только после зелёных проверок.
+Для 0.1 публичная ссылка согласована.
 
 CI (позже): typecheck + test + build + playtest на pull request.
 

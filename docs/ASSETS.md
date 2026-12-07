@@ -7,7 +7,7 @@
 
 ```
 public/assets/
-  placeholder/    временные SVG/PNG с финальными ключами
+  placeholder/    временные пиксельные PNG с финальными ключами
   ui/             панели, кнопки, иконки
   world/          фон, дом, грядки
   crops/          культуры по стадиям
@@ -20,32 +20,33 @@ public/assets/
 
 ## 2. Плейсхолдеры MVP
 
-| Ключ | Файл | Автор | Лицензия | Статус |
-| --- | --- | --- | --- | --- |
-| `bg_farm` | `placeholder/bg_farm.svg` | проект | CC0 | план |
-| `house` | `placeholder/house.svg` | проект | CC0 | план |
-| `plot_empty` | `placeholder/plot_empty.svg` | проект | CC0 | план |
-| `plot_tilled` | `placeholder/plot_tilled.svg` | проект | CC0 | план |
-| `plot_locked` | `placeholder/plot_locked.svg` | проект | CC0 | план |
-| `crop_radish` | `placeholder/crop_radish.svg` | проект | CC0 | план |
-| `crop_carrot` | `placeholder/crop_carrot.svg` | проект | CC0 | план |
-| `crop_wheat` | `placeholder/crop_wheat.svg` | проект | CC0 | план |
-| `icon_coin` | `placeholder/icon_coin.svg` | проект | CC0 | план |
-| `icon_xp` | `placeholder/icon_xp.svg` | проект | CC0 | план |
-| `ui_panel` | `placeholder/ui_panel.svg` | проект | CC0 | план |
-| `ui_button` | `placeholder/ui_button.svg` | проект | CC0 | план |
-| `fx_coin` | `placeholder/fx_coin.svg` | проект | CC0 | план |
-| `fx_sparkle` | `placeholder/fx_sparkle.svg` | проект | CC0 | план |
+| Ключ | Файл | Размер | Автор | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| `bg_farm` | `placeholder/bg_farm.png` | 360 × 640 | проект | CC0 | план |
+| `house` | `placeholder/house.png` | 128 × 96 | проект | CC0 | план |
+| `plot_empty` | `placeholder/plot_empty.png` | 96 × 96 | проект | CC0 | план |
+| `plot_tilled` | `placeholder/plot_tilled.png` | 96 × 96 | проект | CC0 | план |
+| `plot_locked` | `placeholder/plot_locked.png` | 96 × 96 | проект | CC0 | план |
+| `crop_radish` | `placeholder/crop_radish.png` | 32 × 32 | проект | CC0 | план |
+| `crop_carrot` | `placeholder/crop_carrot.png` | 32 × 32 | проект | CC0 | план |
+| `crop_wheat` | `placeholder/crop_wheat.png` | 32 × 32 | проект | CC0 | план |
+| `icon_coin` | `placeholder/icon_coin.png` | 16 × 16 | проект | CC0 | план |
+| `icon_xp` | `placeholder/icon_xp.png` | 16 × 16 | проект | CC0 | план |
+| `ui_panel` | `placeholder/ui_panel.png` | 24 × 24 (9-slice) | проект | CC0 | план |
+| `ui_button` | `placeholder/ui_button.png` | 24 × 24 (9-slice) | проект | CC0 | план |
+| `fx_coin` | `placeholder/fx_coin.png` | 16 × 16 | проект | CC0 | план |
+| `fx_sparkle` | `placeholder/fx_sparkle.png` | 16 × 16 | проект | CC0 | план |
 
-Плейсхолдеры создаются вручную/скриптом в репозитории. Они простые, но
-соблюдают палитру и масштаб из `ART_DIRECTION.md`.
+Плейсхолдеры создаются вручную/скриптом в репозитории, в 1x, с палитрой из
+`ART_DIRECTION.md`. На M1 допустимо рисовать примитивами Phaser, затем заменить
+PNG с теми же ключами.
 
 ## 3. Шрифты
 
 | Шрифт | Лицензия | Источник | Статус |
 | --- | --- | --- | --- |
-| Nunito | OFL 1.1 | Google Fonts | кандидат |
-| Rubik | OFL 1.1 | Google Fonts | кандидат |
+| Silkscreen | OFL 1.1 | Google Fonts | кандидат |
+| Pixelify Sans | OFL 1.1 | Google Fonts | кандидат |
 
 Для офлайна и стабильности шрифт лучше положить в `public/assets/fonts`
 и подключить локально.
@@ -60,6 +61,7 @@ public/assets/
 | Vite | MIT | сборка |
 | Vitest | MIT | тесты |
 | Playwright | Apache-2.0 | тесты |
+| Aseprite / LibreSprite / Piskel | разная | рисование пиксель-арта |
 
 ## 5. Кандидаты на финальный арт
 
