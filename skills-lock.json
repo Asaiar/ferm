@@ -1,0 +1,101 @@
+{
+  "skills": {
+    "phaser-architect": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "5838b087d4f9ba36f63fa4c5a9951a937bab237f0c187ccdd942fe0dbcdc9a53",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-architect/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    },
+    "phaser-asset-advisor": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "8c0c23b9c951b6980d8fef5409b899d44a92a381a0b1bca57fe3134dde066bd8",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-asset-advisor/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    },
+    "phaser-coder": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "6668695949bcf852a9d01c6d49eb9f878c892538dc57e81f4031a98581f95cb9",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-coder/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    },
+    "phaser-debugger": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "b15920a9012261d10b62da40707d670cdd6d4b79c9a8c5fc9c1b7f7481109086",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-debugger/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    },
+    "phaser-gdd": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "6df1b73b40253e8538723d199e7d9a2ee83c67a9ac7c80ef2f328cdcd6034445",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-gdd/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    },
+    "phaser-init": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "c55e2d13a13fe10e6b5ce0c906548f93f3076bd85ce705742b3290b8a71e41f8",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-init/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    },
+    "phaser-input": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "d007db5a5a938b9b68ad7567ee74fafe20b403ea06bb31793fd36115849d2147",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-input/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    },
+    "phaser-mobile": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "5adce93d863000541cd75c558deaffba48b4dfaa6288d178c01a825e3c082210",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-mobile/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    },
+    "phaser-playtest": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "3d4b8c573021136a8091120b23a2d41619bd15d8f0e529f0ef3fbaf25797e7db",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-playtest/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    },
+    "phaser-saveload": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "35546f332675e50fe5110800b6b292061f1fb81934bd64e9c8fe5fa3f451f13a",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-saveload/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    },
+    "phaser-scene": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "6d5b991adca7f28a8e57f857e3a9bf1bd0ff89662997d718acd9e15acf336589",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-scene/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    },
+    "phaser-ui": {
+      "commit": "28c9380798950c5eb9820fa19a1b55f5eee2ac0a",
+      "computedHash": "019d75d26312eb6ea361614acd9223a8698c0fb4597f133c233e7650317ee64e",
+      "installMode": "copy",
+      "skillPath": "skills/phaser-ui/SKILL.md",
+      "source": "Yakoub-ai/phaser4-gamedev",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
