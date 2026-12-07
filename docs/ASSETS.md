@@ -77,11 +77,11 @@ public/assets/
 
 | Звук | Источник | Лицензия | Статус |
 | --- | --- | --- | --- |
-| `sfx_plant` | TBD | TBD | план |
-| `sfx_harvest` | TBD | TBD | план |
-| `sfx_sell` | TBD | TBD | план |
-| `sfx_levelup` | TBD | TBD | план |
-| `music_farm` | TBD | TBD | опционально |
+| `sfx_plant` | Kenney (CC0) | CC0 | план |
+| `sfx_harvest` | Kenney (CC0) | CC0 | план |
+| `sfx_sell` | Kenney (CC0) | CC0 | план |
+| `sfx_levelup` | Kenney (CC0) | CC0 | план |
+| `music_farm` | — | — | не входит в 0.1 |
 
 Формат: `.ogg` + `.mp3` для совместимости; короткие SFX можно собрать в audio sprite.
 
