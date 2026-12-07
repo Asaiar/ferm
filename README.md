@@ -64,6 +64,15 @@ npm run verify     # typecheck + тесты + production playtest
 Скрипты: `dev`, `build`, `preview`, `typecheck`, `test`, `playtest`,
 `playtest:build`, `verify`.
 
+## Публикация
+
+- GitHub: https://github.com/Asaiar/ferm
+- Vercel: https://ferm-phi.vercel.app
+
+Автодеплой при пуше включится после привязки репозитория к Vercel
+(нужно принять приглашение/перенос под GitHub-аккаунтом `VlaaDess`).
+До этого деплой запускается вручную через Vercel MCP.
+
 ## Правила разработки
 
 Кратко: не начинать код до утверждения дизайна; домен без Phaser; баланс только
